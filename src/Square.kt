@@ -6,7 +6,7 @@ class Square : Shape ("Square") {
         println("Square: $length, $height")
     }
 
-    fun setDimensions(length: Int) {
+    fun setDimensions(length: Int, height: Int) {
         this.length = length
         this.height = height
     }
